@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "950dd9c6a1319d08aec31e0b",
+  "owner": "aftqbhbjs",
+  "repo": "page-ed241ff55d714a55da13f4e1",
+  "title": "TT",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ed241ff55d714a55da13f4e1",
+      "a": "TT",
+      "b": "机场官网线路发布页",
+      "entity": "TT",
+      "brand": "TT",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "b48a54f7b531d75a0da5f72e482a01c8b25fc17cf4e2fcd4aebb0ce7b976e405",
+      "content": {
+        "primary_entity": "TT",
+        "keyword1": "TT",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，再导入 TT 订阅链接即可使用。Windows 可选 Clash Verge，macOS 可选 ClashX Pro，Android 可选 v2rayNG，iOS 可选 Shadowrocket，路由器端可尝试 OpenWrt 搭配相关插件。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，导入订阅即可开始使用 TT 加速服务。",
+          "AI_CLOSING_TITLE": "按需选择，轻松连接",
+          "AI_DESCRIPTION": "，TT 提供基础版、旗舰版与团队版三档订阅，覆盖 100GB 至 1000GB 月流量和 3 至 20 台设备在线需求，节点覆盖普通线路、IPLC 专线及 VIP 高带宽线路，适合日常浏览、流媒体与游戏加速等场景。",
+          "AI_FAQ_ANSWER_1": "打开客户端选择订阅导入，粘贴 TT 提供的订阅地址并更新，节点列表会自动载入，选中节点即可连接。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台。同一时间超出数量时，后连接的设备会挤掉先前的连接，建议按实际设备数选择。",
+          "AI_FAQ_ANSWER_3": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。流量按自然月重置，订阅周期内未用完不结转。",
+          "AI_FAQ_ANSWER_4": "旗舰版包含 IPLC 专线节点，针对游戏流量做了路由优化，延迟通常比普通线路更低；具体延迟取决于本地网络到入口节点的实际链路。",
+          "AI_FAQ_ANSWER_5": "月付和年付均可，年付价格约为十个月费用：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制、流量规则与付费周期。",
+          "AI_FAQ_QUESTION_1": "TT 订阅如何导入客户端？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时几台设备在线？",
+          "AI_FAQ_QUESTION_3": "套餐流量用完后怎么处理？",
+          "AI_FAQ_QUESTION_4": "旗舰版的 IPLC 专线适合打游戏吗？",
+          "AI_FAQ_QUESTION_5": "月付和年付有什么区别？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从流量、设备数量和线路类型三个维度对比，选择适合自己使用习惯的套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 适合轻度浏览，旗舰版每月 300GB、团队版每月 1000GB 适合多设备或高流量场景。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台同时在线，按家中手机、电脑、平板总数挑选更稳妥。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更划算。基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850，长期使用可选年付。",
+          "AI_FEATURE_TITLE_1": "按月流量选档",
+          "AI_FEATURE_TITLE_2": "按设备数量选档",
+          "AI_FEATURE_TITLE_3": "按订阅周期选档",
+          "AI_GUIDE_INTRO": "先确定流量与设备需求，再对照客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "TT 提供多档订阅套餐，支持多设备在线与多种线路选择，配合主流客户端导入订阅，即可用于日常上网、流媒体与游戏加速。",
+          "AI_HERO_SUBTITLE": "多档套餐，多端加速",
+          "AI_HIGHLIGHT_1": "三档套餐，流量从 100GB 到 1000GB",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "普通线路、IPLC 专线与 VIP 节点",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别 ¥150、¥350、¥850。按流量、设备数和线路需求对比即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先看每月流量与同时在线设备数，轻度使用选基础版，多设备或高流量选旗舰版，团队场景选团队版。",
+          "AI_STEP_TEXT_2": "确认设备系统所支持的客户端类型，了解对应客户端的订阅导入方式与适配要求。",
+          "AI_STEP_TEXT_3": "在客户端中新增订阅并粘贴 TT 提供的订阅地址，更新节点后选择线路连接。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "TT 多端加速服务"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "z03c4b.cn",
+    "host": "z03c4b.cn"
+  },
+  "file_hashes": {
+    "index.html": "91da7e63b0321607a03e9598d2f6f127877e543da701a980f6b5133d53b80803",
+    "sitemap.xml": "82b36de8b1db3b63046a01a06510b2bd39ee3936bbc2e0e78e9854269be0ccb2",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3362303aa657d43c53387fc45de4fb0d6a3cc1b5b3983e62165d5d0ef086ae9c",
+    "robots.txt": "bb33ce1544a80df06ec2503812d7186f192b522611db2c5f27f063a5a7d05cea",
+    "303127fde581d9acf34520a9055b40a3.txt": "d5085d30dcf6e77ed2aa4a01fb7670ccffc46622067f0c0254a9d3625e6bb9f8"
+  },
+  "revision": "aa81e63c53e3cea4ac5f42c7fc4087cc632f12f348595337eafa1ea0b935e4b5"
+}
